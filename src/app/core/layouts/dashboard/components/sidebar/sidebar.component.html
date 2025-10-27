@@ -1,0 +1,13 @@
+<z-sidebar class="!p-0 h-full">
+    <nav class="flex flex-col h-full gap-2 p-4">
+    <z-sidebar-group>
+        <z-sidebar-group-label>Menu</z-sidebar-group-label>
+        @for(item of items(); track item.label) {
+        <button (click)="onClickButton(item.uri)" z-button [zType]="item.label === 'Dashboard' ? 'secondary': 'ghost'" class="justify-start">
+            <z-icon [zType]="item.icon" class="mr-2" />
+            {{ item.label }}
+        </button>
+        }
+    </z-sidebar-group>
+    </nav>
+</z-sidebar>

@@ -1,0 +1,13 @@
+{
+  "style": "css",
+  "packageManager": "pnpm",
+  "tailwind": {
+    "css": "src/app/shared/styles/global.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "src/app/shared/ui/components",
+    "utils": "src/app/shared/utils"
+  }
+}

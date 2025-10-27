@@ -1,0 +1,48 @@
+<section class="my-4">
+    <z-breadcrumb>
+      <z-breadcrumb-list zWrap="wrap" zAlign="start">
+        <z-breadcrumb-item>
+          <z-breadcrumb-link zLink="/dashboard">Dashboard</z-breadcrumb-link>
+        </z-breadcrumb-item>
+        <z-breadcrumb-separator />
+        <z-breadcrumb-item>
+          <z-breadcrumb-link zLink="/dashboard/products">Products</z-breadcrumb-link>
+        </z-breadcrumb-item>
+        <z-breadcrumb-separator />
+        <z-breadcrumb-item>
+          <z-breadcrumb-page>List Products</z-breadcrumb-page>
+        </z-breadcrumb-item>
+      </z-breadcrumb-list>
+    </z-breadcrumb>
+</section>
+<section class="flex flex-row items-start">
+    <h2 class="font-semibold dark:text-gray-100 text-2xl">Products</h2>
+</section>
+<section>
+</section>
+<section class="flex justify-end">
+  <z-button (click)="openDialog()">
+    <z-icon zType="bell"></z-icon>
+    Add new product
+  </z-button>
+</section>
+<section>
+  <table z-table>
+      <thead z-table-header>
+        <tr z-table-row>
+          <th z-table-head>Code</th>
+          <th z-table-head>Name</th>
+          <th z-table-head>Price</th>
+        </tr>
+      </thead>
+      <tbody z-table-body>
+        @for (product of products(); track product.code) {
+          <tr z-table-row>
+            <td z-table-cell class="font-medium">{{ product.code }}</td>
+            <td z-table-cell>{{ product.name }}</td>
+            <td z-table-cell>{{ product.price | currency: 'BRL' : 'symbol' : '4.2-2' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+</section>

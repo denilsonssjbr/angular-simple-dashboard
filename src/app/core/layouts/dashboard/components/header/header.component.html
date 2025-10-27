@@ -1,0 +1,19 @@
+<z-header>
+    <div class="flex items-center justify-between w-full">
+        <div class="font-semibold text-lg flex items-center">
+        <img src="https://zardui.com/images/zard.svg" alt="Logo" width="24" height="24" class="dark:invert"/>
+        <span class="ml-2">ZardUI</span>
+        </div>
+        <div class="flex items-center gap-2">
+        <button z-button zType="ghost" zSize="sm">
+            <z-icon zType="search" />
+        </button>
+        <button z-button zType="ghost" zSize="sm">
+            <z-icon zType="bell" />
+        </button>
+        <button z-button zType="ghost" zSize="sm" (click)="toggleTheme()">
+            <z-icon [zType]="getCurrentTheme() === 'light' ?  'moon': 'sun'" />
+        </button>
+        </div>
+    </div>
+</z-header>

@@ -1,0 +1,12 @@
+<z-layout class="h-screen border rounded-md overflow-hidden">
+  <app-header />
+  <z-layout class="h-full flex flex-row">
+    <app-sidebar />
+    <z-layout class="h-full">
+      <z-content class="min-h-[200px]">
+        <router-outlet />
+      </z-content>
+       <app-footer />
+    </z-layout>
+  </z-layout>
+</z-layout>
